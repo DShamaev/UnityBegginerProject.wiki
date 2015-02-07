@@ -3,3 +3,6 @@
 
 2. You should get this
 ![](https://monosnap.com/file/R5jIfAkQgjKKVnqpq5Rcizz1VmYrrU.png)
+
+3. Create an empty game object and drag textures on it.
+![](https://monosnap.com/file/AMTkMjdWUWTbcVjaXGCxPoqdFdoIBH.png)
