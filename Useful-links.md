@@ -21,6 +21,6 @@ Understanding positions and screen resolution
 http://stackoverflow.com/questions/22594074/
 
 ##Tiling##
-Seanba blog
+Sean Barton blog
 
 http://www.seanba.com
