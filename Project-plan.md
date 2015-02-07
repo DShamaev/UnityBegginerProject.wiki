@@ -14,7 +14,7 @@
       6. Basic interactions between animals 
 
 2. Improvements
-  1. Better environment 
+  1. Better environment [#12](../issues/12)
     1. Custom-shaped trees, water pools
       1. Custom plants
     2. Rivers
