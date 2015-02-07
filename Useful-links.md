@@ -21,6 +21,6 @@ Understanding positions and screen resolution
 http://stackoverflow.com/questions/22594074/
 
 ##Tiling##
-Sean Barton blog
+Sean Barton blog (Tiled2Unity developer)
 
 http://www.seanba.com
