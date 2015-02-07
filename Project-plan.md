@@ -1,6 +1,6 @@
 1. Project recreation
   1. Environment
-    1. Create tile based background
+    1. Create tile based background #12
     2. Create spawn system for trees/water pools
   2. Animals system
     1. Create abstract class with all required methods
