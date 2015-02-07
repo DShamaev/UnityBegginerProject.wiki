@@ -1,7 +1,7 @@
 1. Project recreation
   1. Environment
     1. Create tile based background [#12](../issues/12)
-    2. Create spawn system for trees/water pools
+    2. Create spawn system for trees/water pools [#13](../issues/13)
   2. Animals system
     1. Create abstract class with all required methods
     2. Determine animal classes and species
