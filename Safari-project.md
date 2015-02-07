@@ -1,7 +1,7 @@
-**Project Safari **
-**Platform:** PC, iOS
-**Instrument:** Unity 2d
-**Main idea:** recreate pascal application with enhancements in Unity, then transform it to a game. Original project emulates in simple way geographical nature environment - Safari. 
+Project Safari 
+Platform: PC, iOS
+Instrument: Unity 2d
+Main idea: recreate pascal application with enhancements in Unity, then transform it to a game. Original project emulates in simple way geographical nature environment - Safari. 
 
 Project plan:
 1. Project recreation
