@@ -11,7 +11,7 @@
   * resolves #xxx
   * resolved #xxx
 
-##If you want to link issue with commit##
+##If you want to link issue with a commit##
 1. Use commit hash in issue text.
 2. Use the following constructions in commit message
   * references #xxx
