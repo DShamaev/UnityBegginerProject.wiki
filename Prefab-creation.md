@@ -8,4 +8,6 @@
 ![](https://monosnap.com/file/AMTkMjdWUWTbcVjaXGCxPoqdFdoIBH.png)
 
 4. Drag game object on the bottom panel.
-![Alt text](https://monosnap.com/file/aksNEmASqgFClFLwdAiSeCkuQ8DGjB.png)
+![](https://monosnap.com/file/aksNEmASqgFClFLwdAiSeCkuQ8DGjB.png)
+
+5. Your prefab is created!
