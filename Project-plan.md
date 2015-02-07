@@ -6,7 +6,7 @@
     1. Create abstract class with all required methods
     2. Determine animal classes and species
     3. Animal implementation
-      1. spawn system
+      1. spawn system [#13](../issues/13)
       2. Basic movement system
       3. Basic physics interactions with environment
       4. Scanning
