@@ -6,3 +6,6 @@
 
 3. Create an empty game object and drag textures on it.
 ![](https://monosnap.com/file/AMTkMjdWUWTbcVjaXGCxPoqdFdoIBH.png)
+
+4. Drag game object on the bottom panel.
+![Alt text](https://monosnap.com/file/aksNEmASqgFClFLwdAiSeCkuQ8DGjB.png)
