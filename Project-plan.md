@@ -1,12 +1,3 @@
-##Project summary##
-
-* Project: Safari 
-* Platform: Windows/Linux/iOS/Android
-* Engine: Unity2D
-* Main idea: recreate pascal application with enhancements in Unity, then transform it to a game. Original project emulates in simple way geographical nature environment - Safari. 
-
-##Project plan##
-
 1. Project recreation
   1. Environment
     1. Create tile based background
